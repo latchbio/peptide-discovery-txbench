@@ -1,4 +1,4 @@
-# Peptide-Discovery Bench
+# Peptide-Discovery TxBench
 
 Tests whether AI agents can make evidence-based decisions across an entire peptide drug discovery program from target tractability and hit generation to lead optimization. Each program is reconstructed from real experimental data, and each step is graded against the program's actual outcome. Scores show the share of attempts that solve an entire program, requiring every step to be right.
 
@@ -10,4 +10,4 @@ harbor run .
 ```
 
 The PeptideBench live leaderboard will be hosted at benchmarks.bio/peptidebench.
-# peptide-discovery-txbench
+
