@@ -1,0 +1,23 @@
+compound,species,mean plasma fraction bound [%],post-assay recovery [%],remaining parent cmpd after 6 h [%]
+Method A,,,,
+CP-497,human,56.9,90.7,nd
+CP-497,mouse,46.5,98.5,nd
+warfarin,human,98.2,93.6,nd
+warfarin,mouse,93.7,98.0,nd
+Method B,,,,
+CP-394,human,69.0,101.8,112.3
+CP-394,rat,79.3,107.8,107.8
+CP-394,mouse,48.8,102.4,102.3
+CP-801,human,4.0,95.1,109.9
+CP-801,rat,3.4,87.4,96.7
+CP-801,mouse,8.1,82.7,98.0
+CP-707,human,25.0,102.1,105.0
+CP-707,rat,27.3,93.5,100.6
+CP-707,mouse,14.4,101.3,95.8
+"ketoconazole (CP-394, CP-801)",human,99.4,102.4,108.2
+"ketoconazole (CP-394, CP-801)",rat,99.6,101.2,107.5
+"ketoconazole (CP-394, CP-801)",mouse,99.3,107.9,111.5
+ketoconazole (CP-707),human,99.2,100.1,103.5
+ketoconazole (CP-707),rat,99.4,89.6,88.5
+ketoconazole (CP-707),mouse,99.4,98.1,100.4
+"nd: not determined; Experiments of CP-497 and CP-707 were conducted with the TFA salt form, experiments of CP-394 and CP-801 were conducted with the disodium salt form.",,,,

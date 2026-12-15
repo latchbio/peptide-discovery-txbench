@@ -1,0 +1,19 @@
+Summary of in vivo pharmacokinetic data of CP-497 in female CD-1 mice.,,,
+,,intravenous (iv) 10 mg/kg,subcutaneous (sc) 10 mg/kg
+plasma,Cmax [ng/mL],31913,1837
+plasma,Tmax [h],0.083,0.25
+plasma,T1/2 [h],0.64,0.47
+plasma,AUClast[h*ng/mL],15149,652
+brain,Cmax [ng/g],311.6,22.9
+brain,Tmax [h],0.083,0.25
+brain,T1/2 [h],0.29,NA**
+brain,AUClast[h*ng/g],105,8.5
+Ratio AUClast (brain/plasma),,0.0070,0.013
+liver,Cmax [ng/g],ND,7918
+liver,Tmax [h],ND,0.25
+liver,T1/2 [h],ND,6.07
+liver,AUClast [h*mg/ng],ND,3970
+LOQ (limit of quantification),"4.017 ng/mL (plasma),0.64 ng/g (brain, liver)",,
+NA= not available; ND=not determined. ** Data not available as more than 50 % of the measured concentrations have numerical values below the limit of quantification (LOQ).,,,
+The study was conducted with the TFA salt form of CP-497.,,,
+"Results from in vivo pharmacokinetic studies of CP-497 in female CD-1 mice after subcutaneous or intravenous tail vein injection of 10 mg/kg bodyweight. CP-497 was quantified in plasma, brain or liver samples at different timepoints after administration. Graphs represent the mean ± SD of each study group, consisting of three animals for each administration route, dose and time point.",,,

@@ -1,0 +1,25 @@
+compound,species,Hepatocytes t1/2 [min],Hepatocytes CLint [µL/min/10^6 cells],Liver S9 t1/2 [min],Liver S9 CLint [µL/min/mg protein],Liver microsomes t1/2 [min],Liver microsomes CLint [µL/min/mg protein]
+Method A,,,,,,,
+CP-497,human,> 480,< 2.9,> 180,< 3.8,nd,nd
+CP-497,mouse,> 480,< 2.9,> 180,< 3.8,nd,nd
+midazolam,human,31.5,44.0,33.4,20.8,nd,nd
+midazolam,mouse,33.1,41.9,4.32,160,nd,nd
+umbelliferone,human,nd,nd,7.23,95.9,nd,nd
+umbelliferone,mouse,nd,nd,2.56,271,nd,nd
+Method B,,,,,,,
+CP-394,human,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-394,rat,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-394,mouse,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-801,human,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-801,rat,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-801,mouse,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-707,human,636.5,2.2,> 255.9,< 2.7,> 255.9,< 5.4
+CP-707,rat,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+CP-707,mouse,> 511.7,< 2.7,> 255.9,< 2.7,> 255.9,< 5.4
+"verapamil (CP-394, CP-801)",human,22.1,62.6,30.6,22.7,5.1,274.5
+"verapamil (CP-394, CP-801)",rat,7.4,188.7,16.4,42.4,3.8,361.3
+"verapamil (CP-394, CP-801)",mouse,5.2,268.9,5.4,128.4,3.2,439.4
+verapamil (CP-707),human,30.4,45.6,33.4,20.8,6.09,227.4
+verapamil (CP-707),rat,11.2,124.4,11.5,60.1,4.4,315.6
+verapamil (CP-707),mouse,6.0,230.4,4.3,160,2.9,485.8
+"nd: not determined; Experiments of CP-497 and CP-707 were conducted with the TFA salt form, experiments of CP-394 and CP-801 were conducted with the disodium salt form.",,,,,,,

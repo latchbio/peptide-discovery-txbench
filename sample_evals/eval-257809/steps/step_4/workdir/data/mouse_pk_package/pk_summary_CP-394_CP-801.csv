@@ -1,0 +1,20 @@
+Summary of in vivo pharmacokinetic studies of CP-394 and CP-801 in male and female CD-1 mice.,,,,,,,,,,,,,
+,,CP-394,,,,,,CP-801,,,,,
+,,subcutaneous (sc),,,,,,subcutaneous (sc),,,,,
+,,3 mg/kg,,10 mg/kg,,30 mg/kg,,3 mg/kg,,10 mg/kg,,30 mg/kg,
+,,male,female,male,female,male,female,male,female,male,female,male,female
+plasma,Cmax [ng/mL],2540,1170,6405,4290,31299,14667,4333,3907,13800,12633,39467,32800
+plasma,Tmax [h],0.083,0.083,0.25,0.083,0.083,0.083,0.25,0.25,0.25,0.25,0.25,0.25
+plasma,C0.25h [ng/mL],2326,1010,6405,3420,19158,10300,4333,3907,13800,12633,39467,32800
+plasma,T1/2 [h],0.38,0.32,NA*,0.37,NA*,NA*,0.41,0.36,0.84,0.31,0.65,0.94
+plasma,AUClast /D [h*mg/ml],404,196,261,210,324,198,1224,735,1172,858,1074,740
+brain,Cmax [ng/g],23.3,4.11,31.9,15.2,315,82.0,33.4,9.90,77.0,31.4,98.0,71.3
+brain,Tmax [h],0.083,0.25,0.083,0.25,0.083,0.083,2.00,0.50,0.50,0.50,1.00,0.50
+brain,C0.25h [ng/mL],8.43,4.11,25.0,15.2,65.4,46.4,25.5,8.7,22.5,24.2,69.1,59.0
+brain,T1/2 [h],NA*,NA,0.75,1.15,0.69,0.81,NA,NA,2.17,1.86,1.89,2.36
+brain,AUClast/D [h*mg/ng],2.88,0.93,1.73,1.34,2.41,1.84,25.0,5.45,12.5,6.61,11.2,7.59
+Ratio AUC_last (brain/plasma),,0.0071,0.0047,0.0066,0.0064,0.0075,0.0093,0.020,0.0074,0.011,0.0077,0.010,0.0103
+LOQ (limit of quantification),,"0.2 ng/mL (plasma), 1 ng/g (brain)",,,,,,"1 ng/mL (plasma), 2.5 ng/g (brain, male), 5 ng/g (brain, female)",,,,,
+NA = not available,,,,,,,,,,,,,
+*T1/2 was reported as NA since Rsq < 0.85.,,,,,,,,,,,,,
+The studies were conducted with the disodium salt form of CP-394 and CP-801.,,,,,,,,,,,,,

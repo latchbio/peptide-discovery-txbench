@@ -1,0 +1,9 @@
+"Calculated physicochemical properties, calculated with CDD vault.",,,,,,
+compound,CP-626,CP-497,CP-394,CP-801,CP-646,CP-707
+Molecular weight [g/mol],649.70,655.75,648.72,573.61,646.70,652.75
+ClogD,-0.8,-1.9,-0.3,-2.5,-0.1,-1.2
+H-bond donors,6,6,5,9,6,6
+H-bond acceptors,14,14,14,15,14,14
+CNS MPO score,3.0,3.0,3.0,2.3,3.0,3.0
+Topological polar surface area (TPSA) [Å²],211.3,211.3,218.9,252.8,218.0,218.0
+Rotatable bonds,14,15,14,16,13,14

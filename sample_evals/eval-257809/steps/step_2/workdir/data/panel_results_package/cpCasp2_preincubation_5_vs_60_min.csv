@@ -1,0 +1,19 @@
+,pIC50 (cpCasp2) 5 min preincubation,,,pIC50 (cpCasp2) 60 min preincubation,,,
+compound,mean,SD,N,mean,SD,N,P value
+CP-843,7.83,0.17,34,7.74,0.10,3,0.2658
+CP-451,8.04,0.17,4,8.01,0.10,3,0.7807
+CP-809,7.89,0.15,4,8.04,0.45,3,0.6276
+CP-719,7.88,0.13,5,7.97,0.14,3,0.4241
+CP-594,7.84,0.21,5,8.04,0.12,3,0.1396
+CP-626,8.31,0.22,4,8.02,0.08,3,0.0716
+CP-586,8.18,0.23,4,7.78,0.05,3,0.0354*
+CP-497,8.01,0.19,17,8.08,0.01,3,0.1464
+CP-695,7.10,0.14,6,6.82,0.07,3,0.0055*
+CP-955,6.54,0.29,7,5.98,0.26,3,0.0352*
+CP-394,6.63,0.10,7,6.63,0.06,3,>0.9999
+CP-801,6.49,0.21,7,6.22,0.07,3,0.0160*
+CP-927,6.42,0.21,7,5.35,0.87,3,0.1637
+CP-646,7.12,0.16,11,6.94,0.10,3,0.0666
+CP-895,6.51,0.11,7,6.40,0.06,3,0.0701
+CP-707,7.57,0.17,53,7.29,0.26,3,0.1961
+Statistical analysis was performed using an unpaired two-tailed t-test with Welch's correction (GraphPad Prism v 11.0.2) with no correction for multiple comparisons. Differences were considered statistically significant at P < 0.05 and are indicated by an asterisk (*).,,,,,,,

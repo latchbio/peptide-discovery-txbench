@@ -1,0 +1,46 @@
+compound,matrix,species,t1/2 [min]
+Method A,,,
+CP-497,blood,human,> 480
+CP-497,blood,mouse,> 480
+CP-497,plasma,human,> 480
+CP-497,plasma,mouse,> 480
+warfarin,blood,human,> 480
+warfarin,blood,mouse,> 480
+warfarin,plasma,human,> 480
+warfarin,plasma,mouse,> 480
+propantheline,blood,human,53.2
+propantheline,blood,mouse,27.8
+propantheline,plasma,human,20.7
+propantheline,plasma,mouse,49.8
+Method B,,,
+CP-394,blood,human,99
+CP-394,blood,rat,156
+CP-394,blood,mouse,131
+CP-394,plasma,human,> 512
+CP-394,plasma,rat,> 512
+CP-394,plasma,mouse,> 512
+CP-801,blood,human,> 512
+CP-801,blood,rat,> 512
+CP-801,blood,mouse,> 512
+CP-801,plasma,human,> 512
+CP-801,plasma,rat,> 512
+CP-801,plasma,mouse,264.3
+CP-707,blood,human,> 512
+CP-707,blood,rat,> 512
+CP-707,blood,mouse,> 512
+CP-707,plasma,human,> 512
+CP-707,plasma,rat,> 512
+CP-707,plasma,mouse,> 512
+"propantheline (CP-394, CP-801)",blood,human,19.70
+"propantheline (CP-394, CP-801)",blood,mouse,40.62
+"propantheline (CP-394, CP-801)",plasma,human,24.14
+"propantheline (CP-394, CP-801)",plasma,mouse,41.56
+propantheline (CP-707),blood,human,22.51
+propantheline (CP-707),blood,mouse,36.45
+propantheline (CP-707),plasma,human,26.28
+propantheline (CP-707),plasma,mouse,38.64
+"mevinolin (CP-394, CP-801)",blood,rat,< 4.51
+"mevinolin (CP-394, CP-801)",plasma,rat,< 4.51
+mevinolin (CP-707),blood,rat,3.97
+mevinolin (CP-707),plasma,rat,< 4.51
+"Experiments of CP-497 and CP-707 were conducted with the TFA salt form, experiments of CP-394 and CP-801 were conducted with the disodium salt form.",,,

@@ -1,0 +1,14 @@
+compound,solubility limit (µM)
+reserpine,7.81a
+tamoxifen,15.6a
+verapamil,> 500a
+progesterone,22.88b
+CP-497,≥ 100a
+CP-394,292.11b
+CP-801,304.28b
+CP-707 (TFA salt),5620c
+CP-707 (disodium salt),≥ 143530c
+a Determined according to turbidimetric solubility method. Measurements were performed in triplicate.,
+b Determined according to kinetic solubility method A. Any value close to or above 300 µM indicates that the compound may have a solubility at or above 300 µM. Measurements were performed in duplicate.,
+c Determined according to kinetic solubility method B. Measurements were performed in duplicate.,
+"Experiments of CP-497 were conducted with the TFA salt form, experiments of CP-394 and CP-801 were conducted with the disodium salt form.",

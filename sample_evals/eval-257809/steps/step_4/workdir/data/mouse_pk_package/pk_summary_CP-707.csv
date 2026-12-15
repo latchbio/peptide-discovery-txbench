@@ -1,0 +1,33 @@
+Summary of in vivo pharmacokinetic studies of CP-707 in male and female CD-1 mice.,,,,,,,,,,,,,,,
+,,Disodium salt,,,,,,,,,,Disodium salt,,,
+,,subcutaneous (sc),,,,,,,,,,peroral (po),,,
+,,0.3 mg/kg,,1mg/kg,,3 mg/kg,,10 mg/kg,,30 mg/kg,,10 mg/kg,,50 mg/kg,
+,,male,female,male,female,male,female,male,female,male,female,male,female,male,female
+plasma,Cmax [ng/mL],89.6,91.0,333,244,1743,2197,4343,6080,14533,9383,nd,nd,nd,nd
+plasma,Tmax [h],0.083,0.083,0.083,0.083,0.083,0.083,0.083,0.083,0.083,0.083,nd,nd,nd,nd
+plasma,C0.25h [ng/mL],83.5,64.6,329,194,1373,919,2817,2587,12467,9173,nd,nd,nd,nd
+plasma,T1/2 [h],0.24,NA*,0.29,0.24,0.28,0.14,0.267,0.34,1.10,NA*,nd,nd,nd,nd
+plasma,AUClast /D [h*mg/ml],167,151,182,118,213,185,174,160,207,165,nd,nd,nd,nd
+brain,Cmax [ng/g],NA**,NA**,3.58,1.58,7.03,55.6,27.9,61.1,68.5,28.1,nd,nd,nd,nd
+brain,Tmax [h],NA**,NA**,0.25,0.083,0.5,0.083,0.083,0.083,0.083,0.083,nd,nd,nd,nd
+brain,C0.25h [ng/mL],NA**,NA**,3.58,1.35,5.02,24.0,22.7,36.0,57.9,26.0,nd,nd,nd,nd
+brain,T1/2 [h],NA**,NA**,0.34,NA**,NA***,NA*,1.36,0.87,2.08,1.21,nd,nd,nd,nd
+brain,AUClast /D [h*mg/ng],NA**,NA**,1.83,0.67,2.02,5.83,1.97,2.91,2.00,1.20,nd,nd,nd,nd
+Ratio AUClast (brain/plasma),,NA,NA,0.010,0.006,0.010,0.032,0.011,0.018,0.010,0.007,nd,nd,nd,nd
+,,TFA salt,,,,,,,,,,TFA salt,,,
+,,subcutaneous (sc),,,,,,,,,,peroral (po),,,
+,,0.3 mg/kg,,1mg/kg,,3 mg/kg,,10 mg/kg,,30 mg/kg,,10 mg/kg,,50 mg/kg,
+,,male,female,male,female,male,female,male,female,male,female,male,female,male,female
+plasma,Cmax [ng/mL],nd,nd,nd,nd,1697,1453,3787,3217,13767,15833,0.93,1.42,3.31,2.49
+plasma,Tmax [h],nd,nd,nd,nd,0.083,0.083,0.083,0.5,0.083,0.083,0.25,0.25,0.083,0.25
+plasma,C0.25h [ng/mL],nd,nd,nd,nd,774,600,3053,2623,8400,8587,0.93,1.42,1.60,2.49
+plasma,T1/2 [h],nd,nd,nd,nd,0.16,0.291,NA*,NA*,2.79,1.09,NA*,NA*,NA*,NA*
+plasma,AUClast /D [h*mg/ml],nd,nd,nd,nd,150,127,189,214,139,145,0.27,0.16,0.191,0111
+brain,Cmax [ng/g],nd,nd,nd,nd,85,90,29.4,11.5,177,80,NA**,NA**,NA**,NA**
+brain,Tmax [h],nd,nd,nd,nd,0.083,0.083,0.25,0.25,0.083,0.25,NA**,NA**,NA**,NA**
+brain,C0.25h [ng/mL],nd,nd,nd,nd,10.90,3.55,29.40,11.50,113,80,NA**,NA**,NA**,NA**
+brain,T1/2 [h],nd,nd,nd,nd,NA*,0.668,0.88,1.32,NA*,NA*,NA**,NA**,NA**,NA**
+brain,AUClast /D [h*mg/ng],nd,nd,nd,nd,5.47,3.33,2.01,1.60,2.68,2.22,NA**,NA**,NA**,NA**
+Ratio AUClast (brain/plasma),,nd,nd,nd,nd,0.037,0.026,0.006,0.0075,0.019,0.015,NA,NA,NA,NA
+LOQ (limit of quantification),,"0.1-0.5 ng/mL (plasma), 1 ng/g (brain)",,,,,,,,,,,,,
+NA= not available; nd = not determined; *T1/2 was reported as NA since Rsq < 0.85. ; **Data not available as more than 50 % of the values were below the limit of quantification.; *** T1/2 was reported as NA since the last two timepoints were used for AUCinf calculation.,,,,,,,,,,,,,,,

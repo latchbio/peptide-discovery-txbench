@@ -1,0 +1,19 @@
+,Papp A-B [*10-6 cm/s] ± SD,Papp B-A [*10-6 cm/s] ± SD,efflux ratio,RecA-B [%],RecB-A [%],TEER A-B [Ω×cm2],TEER B-A [Ω×cm2],LY LeakageA-B [%],LY LeakageB-A [%]
+Method A,,,,,,,,,
+CP-497 + elacridar,0.0 ± 0.0089,0.012,nc,115,109,,,,
+antipyrine + elacridar,49.7 ± 5.46,43.1 ± 2.63,8.57,128,109,,,,
+prazosin + elacridar,33.3 ± 4.0,19.1 ± 1.79,0.58,129,105,,,,
+CP-497 - elacridar,0.0073 ± 0.0045,0.032 ± 0.0047,5.71,95,109,,,,
+antipyrine - elacridar,47.0 ± 7.34,33.1 ± 1.81,0.716,115,112,,,,
+prazosin - elacridar,2.65 ± 0.413,72.6 ± 12.4,28.1,107,112,,,,
+Method B,,,,,,,,,
+CP-394,0.39,0.69,1.74,94,103,88,87,0.20,0.20
+CP-801,0.64,0.62,0.97,110,100,88,87,0.22,0.24
+CP-707,0.27,0.22,0.81,97,112,91,93,0.48,0.36
+"imatinib (CP-394, CP-801)",3.73,36.49,9.92,93,93,90,90,0.18,0.22
+imatinib (CP-707),3.49,27.54,7.89,76,83,90,91,0.52,0.60
+"prazosin (CP-394, CP-801)",14.56,38.50,2.66,92,99,89,88,0.14,0.15
+prazosin (CP-707),17.32,39.64,2.29,109,119,89,92,0.52,0.34
+"metoprolol (CP-394, CP-801)",28.90,31.18,1.08,109,96,90,90,0.14,0.20
+metoprolol (CP-707),28.24,30.87,1.09,108,106,88,90,0.51,0.38
+"Measurements were performed in duplicate. nc: not calculated: Efflux ratio could not be calculated accurately due to the compound having very low Papp values in both A-B and B-A directions. Experiments of CP-497 and CP-707 were conducted with the TFA salt form, experiments of CP-394 and CP-801 were conducted with the disodium salt form.",,,,,,,,,
